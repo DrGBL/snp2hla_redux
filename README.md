@@ -1,4 +1,6 @@
 # SNP2HLA Redux
+[![DOI](https://zenodo.org/badge/github/608168654.svg)](https://doi.org/10.5281/zenodo.24724923)
+
 This is a modification, simplification, and overhaul of **HLA-TAPAS** which handles HLA reference panel construction (*MakeReference*) and HLA imputation (*SNP2HLA*). It also handles *Cook-HLA* and building genetic maps (*MakeGeneticMap*), but these features are in development.
 
 This tool does not handle association studies, for which we recommend the use of proper GWAS software to better adjust for relatedness (e.g. REGENIE, SAIGE).
